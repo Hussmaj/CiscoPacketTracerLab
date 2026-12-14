@@ -13,6 +13,7 @@ Målet er å få bedre forståelse for hvordan nettverk fungerer i praksis, og l
 2. [LAN-Hub](projects/LAN-Hub-Network.pkt)
 3. [LAN-Switch](projects/LAN-Switch-Network.pkt)
 4. [LAN-Router](projects/LAN-Router-Network.pkt)
+5. [OSPF-3-rutere](projects/OSPF-lab-3-rutere.pkt)
 
 
 ## Mål
