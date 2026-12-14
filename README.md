@@ -15,7 +15,7 @@ Målet er å få bedre forståelse for hvordan nettverk fungerer i praksis, og l
 4. [LAN-Router](projects/LAN-Router-Network.pkt)
 5. [OSPF-3-rutere](projects/OSPF-lab-3-rutere.pkt)
 
-**Iliiustrasjon: OSPF med 3 rutere**  
+**Illustrasjon: OSPF med tre rutere**    
 <img width="705" height="551" alt="image" src="https://github.com/user-attachments/assets/e71cb64b-ddb6-4a01-999a-a13821382ad9" />
 
 
